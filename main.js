@@ -34,7 +34,7 @@ function reload() {
             language = document.getElementById("language").value;
             if (document.getElementById("basemapUrl").value.length === 0) {
                 basemapUrls = [
-                    "https://cartodb-basemaps-a.global.ssl.fastly.net/rastertiles/voyager_nolabels/{z}/{x}/{y}.png",
+                    "https://mapapi.geodata.gov.hk/gs/api/v1.0.0/xyz/basemap/WGS84/{z}/{x}/{y}.png",
                     "https://mapapi.geodata.gov.hk/gs/api/v1.0.0/xyz/label/hk/{lang}/WGS84/{z}/{x}/{y}.png"
                 ];
                 document.getElementById("basemapUrl").value = basemapUrls.join("\n");
@@ -136,8 +136,6 @@ function initMap() {
                     '<span class="logo-box"><img src="./one_bite_logo.png" alt="One Bite Design Studio" style="height: 40px;"></span>' +
                     '<span class="logo-box">Funded by <a href="https://www.onebitedesign.com" target="_blank">One Bite Design Studio</a></span>' +
                     `${attributionPrefix} | ` +
-                    '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> ' +
-                    '&copy; <a href="https://carto.com/attributions" target="_blank">CARTO</a> ' +
                     '&copy; <a href="https://api.portal.hkmapservice.gov.hk/disclaimer" target="_blank">HKSAR Gov</a>'
             }).addTo(tileLayers);
             first = false;
@@ -589,7 +587,7 @@ let lastJourneyTimesTree = null;
 
 let language = "zh";
 let basemapUrls = [
-    "https://cartodb-basemaps-a.global.ssl.fastly.net/rastertiles/voyager_nolabels/{z}/{x}/{y}.png",
+    "https://mapapi.geodata.gov.hk/gs/api/v1.0.0/xyz/basemap/WGS84/{z}/{x}/{y}.png",
     "https://mapapi.geodata.gov.hk/gs/api/v1.0.0/xyz/label/hk/{lang}/WGS84/{z}/{x}/{y}.png"
 ];
 let modes = new Set(["kmb", "ctb", "nlb", "gmb", "mtr", "lightRail", "lrtfeeder", "hkkf", "sunferry", "fortuneferry"]);
